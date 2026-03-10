@@ -1,0 +1,188 @@
+/* WAKASAFE Custom Animations */
+
+/* Pulsing animation for SOS button and incident indicators */
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 20px rgba(220, 53, 69, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(220, 53, 69, 0);
+  }
+}
+
+/* Animated vehicle movements */
+@keyframes vehicle-move-1 {
+  0% {
+    transform: translateX(-50px) translateY(-30px) scaleX(-1);
+  }
+  50% {
+    transform: translateX(50px) translateY(-30px) scaleX(-1);
+  }
+  100% {
+    transform: translateX(150px) translateY(-30px) scaleX(-1);
+  }
+}
+
+@keyframes vehicle-move-2 {
+  0% {
+    transform: translateX(100px) translateY(20px);
+  }
+  50% {
+    transform: translateX(0px) translateY(20px);
+  }
+  100% {
+    transform: translateX(-100px) translateY(20px);
+  }
+}
+
+@keyframes vehicle-move-3 {
+  0% {
+    transform: translateX(-80px) translateY(60px) scaleX(-1);
+  }
+  50% {
+    transform: translateX(30px) translateY(60px) scaleX(-1);
+  }
+  100% {
+    transform: translateX(100px) translateY(60px) scaleX(-1);
+  }
+}
+
+/* Bounce animation for floating elements */
+@keyframes bounce-soft {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Fade in animations */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Slide in animation */
+@keyframes slide-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scale animation */
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Shimmer loading effect */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+/* Utility classes for animations */
+.animate-pulse-slow {
+  animation: pulse-slow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2s infinite;
+}
+
+.animate-vehicle-1 {
+  animation: vehicle-move-1 6s ease-in-out infinite;
+}
+
+.animate-vehicle-2 {
+  animation: vehicle-move-2 7s ease-in-out infinite;
+}
+
+.animate-vehicle-3 {
+  animation: vehicle-move-3 8s ease-in-out infinite;
+}
+
+.animate-bounce-soft {
+  animation: bounce-soft 3s ease-in-out infinite;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out;
+}
+
+.animate-fade-in-left {
+  animation: fade-in-left 0.6s ease-out;
+}
+
+.animate-slide-in-up {
+  animation: slide-in-up 0.5s ease-out;
+}
+
+.animate-scale-in {
+  animation: scale-in 0.3s ease-out;
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    to right,
+    #f0f0f0 8%,
+    #f8f8f8 18%,
+    #f0f0f0 33%
+  );
+  background-size: 800px 104px;
+  animation: shimmer 2s infinite;
+}
+
+/* Smooth transitions */
+.transition-smooth {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.transition-smooth-slow {
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
